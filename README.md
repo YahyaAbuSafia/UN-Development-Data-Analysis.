@@ -41,8 +41,9 @@ The project focuses on data collection, cleaning, transformation, quality assess
 ## Project Structure
 
 ```text
-UN-Development-Data-Analysis/
+UN-Development-Data-Analysis./
 │
+├── UN_Development_Data_Analysis.ipynb
 ├── world_bank_africa_raw.csv
 ├── africa_development_indicators_long.csv
 ├── africa_development_indicators_wide.csv
@@ -58,6 +59,7 @@ UN-Development-Data-Analysis/
 │
 └── README.md
 ```
+
 
 ## Data Processing Workflow
 
@@ -79,11 +81,13 @@ UN-Development-Data-Analysis/
 
 | File | Description |
 |---|---|
+| [Analysis Notebook](UN_Development_Data_Analysis.ipynb) | Python notebook containing data collection, cleaning, transformation, analysis, and visualization |
 | [Raw Dataset](world_bank_africa_raw.csv) | Original World Bank development dataset |
 | [Long-Format Dataset](africa_development_indicators_long.csv) | Processed data in long format |
 | [Wide-Format Dataset](africa_development_indicators_wide.csv) | Processed data in wide format |
 | [Data Quality Summary](data_quality_summary.csv) | Summary of data quality assessments |
 | [Data Visualizations](outputs/charts/) | Charts presenting development trends and country comparisons |
+
 
 ## Data Visualizations
 
