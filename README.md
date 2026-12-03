@@ -84,3 +84,19 @@ LinkedIn: https://www.linkedin.com/in/yahyaabusafia
 ---
 
 *This project is part of my continuous learning and practical development in data analysis and information management.*
+
+
+## Data Visualizations
+
+### 1. Internet Usage Trend (2015–2024)
+![Internet Usage](outputs/charts/it.net.user.zs_trend.png)
+
+### 2. GDP – Top 10 African Countries (2024)
+![GDP](outputs/charts/ny.gdp.mktp.cd_top10.png)
+
+### 3. Unemployment Rate Trend (2015–2024)
+![Unemployment Rate](outputs/charts/sl.uem.totl.zs_trend.png)
+
+### 4. Population – Top 10 African Countries (2024)
+![Population](outputs/charts/sp.pop.totl_top10.png)
+
