@@ -1,0 +1,5 @@
+indicator_code,indicator,unit,records,non_missing_values,missing_values,countries,first_year,last_year,missing_pct
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Percent,540,515,25,54,2015,2024,4.63
+NY.GDP.MKTP.CD,GDP (current US$),Current US dollars,540,521,19,54,2015,2024,3.52
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",Percent,540,527,13,54,2015,2024,2.41
+SP.POP.TOTL,"Population, total",People,540,540,0,54,2015,2024,0.0
